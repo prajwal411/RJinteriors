@@ -506,6 +506,8 @@
   .site-footer__grid a { text-decoration-color: rgb(255 244 232 / 0.35); }
   .site-footer__grid a:hover { text-decoration-color: var(--ochre); }
   .site-footer__base { padding-block: 1.5rem 2rem; border-top: 1px solid rgb(255 244 232 / 0.2); font-size: var(--text--1); color: var(--on-ink-soft); }
+  .site-footer__legal { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 0.5rem; }
+  .site-footer__legal a { color: inherit; text-underline-offset: 0.25em; }
   @media (min-width: 64rem) {
     .site-footer__grid { grid-template-columns: 2fr repeat(4, minmax(0, 1fr)); }
     .site-footer__about { grid-column: auto; }
@@ -638,6 +640,13 @@
   .faq-item__answer { display: grid; gap: 0.75rem; max-width: 60ch; color: var(--ink-soft); }
   .faq-item__answer ul { display: grid; gap: 0.4rem; padding-left: 1.25rem; }
   .faq-item__answer a { color: var(--ink); font-weight: 560; text-decoration-color: var(--pink); text-underline-offset: 0.25em; }
+  /* Privacy, terms and data deletion: plain reading text */
+  .legal { max-width: 68ch; display: grid; gap: 1rem; color: var(--ink-soft); }
+  .legal h2 { margin-top: 1.5rem; font-size: var(--text-2); color: var(--ink); }
+  .legal ul, .legal ol { display: grid; gap: 0.4rem; padding-left: 1.25rem; }
+  .legal strong { color: var(--ink); }
+  .legal a { color: var(--ink); font-weight: 560; text-decoration-color: var(--pink); text-underline-offset: 0.25em; }
+  .legal__updated { font-size: var(--text--1); }
   /* The factory: address, phone and hours beside the map */
   .visit { display: grid; gap: 2.5rem; align-items: center; }
   @media (min-width: 56rem) { .visit { grid-template-columns: 5fr 7fr; column-gap: clamp(3rem, 6vw, 6rem); } }
