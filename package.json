@@ -4,7 +4,7 @@
   "description": "Website for RJ Interiors & Constructions (www.rjinteriors.in)",
   "type": "module",
   "scripts": {
-    "build": "node build.mjs",
+    "build": "node build.mjs && node tools/image-sitemap.mjs dist",
     "dev": "node build.mjs --serve"
   },
   "engines": {
