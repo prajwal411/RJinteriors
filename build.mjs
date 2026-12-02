@@ -347,7 +347,8 @@ async function build() {
 <a class="pager__link pager__link--next" href="${next.url}"><span class="pager__dir">Next project</span><span class="pager__name">${esc(next.name)}</span></a>`;
     },
     canonical: (ctx) => absolute(ctx.page.path),
-    robots: (ctx) => (ctx.page.robots ? `<meta name="robots" content="${esc(ctx.page.robots)}">` : ''),
+    // Pages without their own rule let Google show large photo previews.
+    robots: (ctx) => `<meta name="robots" content="${esc(ctx.page.robots || 'index, follow, max-image-preview:large')}">`,
     jsonld: (ctx) => jsonLd(site, ctx.page, absolute, projects, ctx.page.path === '/faq/' ? faq(ctx) : [], ctx.project),
   };
 
