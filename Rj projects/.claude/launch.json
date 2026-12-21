@@ -1,0 +1,68 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "grcchennai-preview",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "--prefix",
+        "D:/Websites/RJ Websites/GRCchennai",
+        "astro",
+        "preview",
+        "--root",
+        "D:/Websites/RJ Websites/GRCchennai",
+        "--port",
+        "4331"
+      ],
+      "port": 4331
+    },
+    {
+      "name": "grcbangalore-out",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4332",
+        "--directory",
+        "D:/Websites/RJ Websites/GRCbangalore/out"
+      ],
+      "port": 4332
+    },
+    {
+      "name": "gfrc-out",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4333",
+        "--directory",
+        "D:/Websites/RJ Websites/gfrcinnovation/dist"
+      ],
+      "port": 4333
+    },
+    {
+      "name": "grckochi-out",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4334",
+        "--directory",
+        "D:/Websites/RJ Websites/GRCkochi/dist"
+      ],
+      "port": 4334
+    },
+    {
+      "name": "frp-out",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4335",
+        "--directory",
+        "D:/Websites/RJ Websites/FRPbangalore/dist"
+      ],
+      "port": 4335
+    }
+  ]
+}

@@ -301,6 +301,7 @@ async function build() {
         .map((t) => `<a href="${t.href}">${esc(t.label)}</a>`).join(', ');
       return [
         p.location && ['Location', esc(p.location)],
+        p.client && ['Client', esc(p.client)],
         ['Building type', `<a href="/projects/?sector=${p.sector}">${esc(p.sectorLabel)}</a>`],
         p.year && ['Year', esc(p.year)],
         made && ['Elements made', made],

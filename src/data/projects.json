@@ -3,6 +3,7 @@
     "id": "courtyard-by-marriott-bengaluru",
     "name": "Courtyard by Marriott",
     "location": "Bengaluru",
+    "client": "MRG Group",
     "sector": "hospitality",
     "brandSite": "grcbangalore",
     "year": "[ASK CLIENT]",
@@ -39,15 +40,15 @@
     ],
     "photos": [
       {
-        "source": "Courtyard Marriott – Bengaluru/cym2.jpg",
+        "source": "Courtyard by Marriott, Bengaluru - MRG Group/Courtyard by Marriott, Bengaluru 02.jpg",
         "alt": "Entrance porch of Courtyard by Marriott with a large arch, columns, cornice and balustrade"
       },
       {
-        "source": "Courtyard Marriott – Bengaluru/cmy3.jpg",
+        "source": "Courtyard by Marriott, Bengaluru - MRG Group/Courtyard by Marriott, Bengaluru 01.jpg",
         "alt": "Arched openings and round columns along the ground floor of the hotel"
       },
       {
-        "source": "Courtyard Marriott – Bengaluru/cym.jpg",
+        "source": "Courtyard by Marriott, Bengaluru - MRG Group/Courtyard by Marriott, Bengaluru 03.jpg",
         "alt": "Geometric jali screens beside the Courtyard by Marriott sign and green wall"
       }
     ]
@@ -84,43 +85,44 @@
     ],
     "photos": [
       {
-        "source": "1 MG Lido Mall/mg1.jpg",
+        "source": "1 MG Lido Mall, MG Road/1 MG Lido Mall, MG Road 01.jpg",
         "crop": {
           "bottom": 0.84
         },
         "alt": "Fluted columns and carved panels on the facade of 1 MG-Lido Mall"
       },
       {
-        "source": "1 MG Lido Mall/mg2.jpg",
+        "source": "1 MG Lido Mall, MG Road/1 MG Lido Mall, MG Road 02.jpg",
         "crop": {
           "bottom": 0.74
         },
         "alt": "Close view of Corinthian capitals and carved panels between the windows"
       },
       {
-        "source": "1 MG Lido Mall/mg3.jpg",
+        "source": "1 MG Lido Mall, MG Road/1 MG Lido Mall, MG Road 03.jpg",
         "crop": {
           "bottom": 0.855
         },
         "alt": "Column rising past two floors of glazing, with carved panels beside it"
       },
       {
-        "source": "1 MG Lido Mall/mg4.jpg",
+        "source": "1 MG Lido Mall, MG Road/1 MG Lido Mall, MG Road 04.jpg",
         "crop": {
           "bottom": 0.855
         },
         "alt": "Corner of the mall with columns, a cornice and a carved panel"
       },
       {
-        "source": "1 MG Lido Mall/mg5.jpg",
+        "source": "1 MG Lido Mall, MG Road/1 MG Lido Mall, MG Road 05.jpg",
         "alt": "Fluted column with a Corinthian capital beside the shopfront"
       }
     ]
   },
   {
     "id": "royal-convention-centre-mysuru",
-    "name": "Royal Convention Centre",
+    "name": "Royal Convention Hall",
     "location": "Mysuru",
+    "client": "Mr Tabrez",
     "sector": "hospitality",
     "brandSite": "grcbangalore",
     "year": "[ASK CLIENT]",
@@ -130,7 +132,7 @@
     "scope": "[ASK CLIENT]",
     "summary": "A full-width jali screen across the front of a convention centre.",
     "description": [
-      "A full-width jali screen with a star pattern covers the upper front of the Royal Convention Centre, an event hall in Mysuru. At dusk the hall's lights shine through it, so the pattern glows from inside.",
+      "A full-width jali screen with a star pattern covers the upper front of the Royal Convention Hall, an event hall in Mysuru. At dusk the hall's lights shine through it, so the pattern glows from inside.",
       "White pilaster panels frame the entrance and carry the centre's name, and the screen runs on either side of them above the glazed ground floor."
     ],
     "work": [
@@ -145,18 +147,18 @@
     ],
     "photos": [
       {
-        "source": "Royal Convention Hall – Mysore/royal1.jpg",
+        "source": "Royal Convention Hall, Mysore - Mr Tabrez/Royal Convention Hall, Mysore 01.jpg",
         "crop": {
           "bottom": 0.765
         },
-        "alt": "Star-pattern jali screen on the Royal Convention Centre, lit from inside at dusk"
+        "alt": "Star-pattern jali screen on the Royal Convention Hall, lit from inside at dusk"
       },
       {
-        "source": "Royal Convention Hall – Mysore/royal2.jpg",
+        "source": "Royal Convention Hall, Mysore - Mr Tabrez/Royal Convention Hall, Mysore 02.jpg",
         "crop": {
           "bottom": 0.765
         },
-        "alt": "Front of the Royal Convention Centre with the jali screen across the upper floor"
+        "alt": "Front of the Royal Convention Hall with the jali screen across the upper floor"
       }
     ]
   },
@@ -184,19 +186,19 @@
     ],
     "photos": [
       {
-        "source": "Aero One – Devanahalli/aero2.jpg",
+        "source": "Aero One, Devanahalli/Aero One, Devanahalli 02.jpg",
         "alt": "Aero One tower with two white jali bands rising from the podium to the roof"
       },
       {
-        "source": "Aero One – Devanahalli/aero1.jpg",
+        "source": "Aero One, Devanahalli/Aero One, Devanahalli 01.jpg",
         "alt": "View up the corner of the tower showing the jali bands"
       },
       {
-        "source": "Aero One – Devanahalli/aero3.jpg",
+        "source": "Aero One, Devanahalli/Aero One, Devanahalli 03.jpg",
         "alt": "Close view of the jali bands between rows of windows"
       },
       {
-        "source": "Aero One – Devanahalli/aero4.jpg",
+        "source": "Aero One, Devanahalli/Aero One, Devanahalli 04.jpg",
         "alt": "Jali band rising beside the balconies, seen from the podium"
       }
     ]
@@ -205,6 +207,7 @@
     "id": "kbn-hospital-kalaburagi",
     "name": "KBN Hospital",
     "location": "Kalaburagi",
+    "client": "Rasme Engineering",
     "sector": "healthcare",
     "brandSite": "grcbangalore",
     "year": "[ASK CLIENT]",
@@ -229,23 +232,24 @@
     ],
     "photos": [
       {
-        "source": "KBN Hospital – Kalburgi/kbn2.jpg",
+        "source": "KBN Hospital, Kalaburagi - Rasme Engineering/KBN Hospital, Kalaburagi 02.jpg",
         "alt": "Front of KBN Hospital with arched jali panels on both wings"
       },
       {
-        "source": "KBN Hospital – Kalburgi/kbn1.jpg",
+        "source": "KBN Hospital, Kalaburagi - Rasme Engineering/KBN Hospital, Kalaburagi 01.jpg",
         "alt": "Side wing of the hospital with jali panels between the windows"
       },
       {
-        "source": "KBN Hospital – Kalburgi/kbn3.jpg",
+        "source": "KBN Hospital, Kalaburagi - Rasme Engineering/KBN Hospital, Kalaburagi 03.jpg",
         "alt": "Entrance gateway with white cladding and a jali panel"
       }
     ]
   },
   {
     "id": "bismilla-green-masjid",
-    "name": "Bismilla Green Masjid",
+    "name": "Bismillah Green Masjid",
     "location": "[ASK CLIENT]",
+    "client": "Beary Group",
     "sector": "worship",
     "brandSite": "grcbangalore",
     "year": "[ASK CLIENT]",
@@ -255,7 +259,7 @@
     "scope": "[ASK CLIENT]",
     "summary": "Large square-grid jali screens and calligraphy for a masjid.",
     "description": [
-      "Bismilla Green Masjid is a multi-storey masjid with a stone-coloured clad front. Large jali screens with a square grid wrap its upper floors, including a projecting bay at the front.",
+      "Bismillah Green Masjid is a multi-storey masjid with a stone-coloured clad front. Large jali screens with a square grid wrap its upper floors, including a projecting bay at the front.",
       "Arabic calligraphy stands out in relief on the cladding beside the bay, and more jali screens run along the side of the building and above the entrance."
     ],
     "work": [
@@ -270,15 +274,15 @@
     ],
     "photos": [
       {
-        "source": "Bismilla Green Masjid/bgm1.jpg",
+        "source": "Bismillah Green Masjid - Beary Group/Bismillah Green Masjid 01.jpg",
         "alt": "Square-grid jali screen on the projecting front of the masjid, with calligraphy on the facade"
       },
       {
-        "source": "Bismilla Green Masjid/bgm2.jpg",
-        "alt": "Jali screens along the side of Bismilla Green Masjid"
+        "source": "Bismillah Green Masjid - Beary Group/Bismillah Green Masjid 02.jpg",
+        "alt": "Jali screens along the side of Bismillah Green Masjid"
       },
       {
-        "source": "Bismilla Green Masjid/bgm3.jpg",
+        "source": "Bismillah Green Masjid - Beary Group/Bismillah Green Masjid 03.jpg",
         "alt": "Entrance of the masjid with jali screens above"
       }
     ]
@@ -286,7 +290,8 @@
   {
     "id": "indian-tiffin-club",
     "name": "Indian Tiffin Club",
-    "location": "[ASK CLIENT]",
+    "location": "Jayanagar, Bengaluru",
+    "client": "RR Hospitality",
     "sector": "hospitality",
     "brandSite": "grcbangalore",
     "year": "[ASK CLIENT]",
@@ -307,11 +312,11 @@
     ],
     "photos": [
       {
-        "source": "Indian Tiffen Club/indian1.jpg",
+        "source": "Indian Tiffin Club, Jayanagar - RR Hospitality/Indian Tiffin Club, Jayanagar 01.jpg",
         "alt": "Indian Tiffin Club building faced with full-height white jali screens"
       },
       {
-        "source": "Indian Tiffen Club/indian3.jpg",
+        "source": "Indian Tiffin Club, Jayanagar - RR Hospitality/Indian Tiffin Club, Jayanagar 03.jpg",
         "alt": "The restaurant's jali facade seen from the street through trees"
       }
     ]
@@ -340,19 +345,19 @@
     ],
     "photos": [
       {
-        "source": "Regal Jewellers – Bangalore/regal2.jpg",
+        "source": "Regal Jewellers, Bangalore/Regal Jewellers, Bangalore 02.jpg",
         "alt": "Regal Jewellers showroom with arched fins across the facade"
       },
       {
-        "source": "Regal Jewellers – Bangalore/regal1.jpg",
+        "source": "Regal Jewellers, Bangalore/Regal Jewellers, Bangalore 01.jpg",
         "alt": "Arched fins around the Regal Jewellers sign"
       }
     ]
   },
   {
     "id": "infant-jesus-shrine",
-    "name": "Infant Jesus Shrine",
-    "location": "[ASK CLIENT]",
+    "name": "Infant Jesus Church",
+    "location": "Viveknagar, Bengaluru",
     "sector": "worship",
     "brandSite": "grcbangalore",
     "year": "[ASK CLIENT]",
@@ -362,7 +367,7 @@
     "scope": "[ASK CLIENT]",
     "summary": "An entrance arch with sculpted angels for a shrine.",
     "description": [
-      "The entrance arch of the Infant Jesus Shrine stands at the gate in front of the shrine buildings. Kneeling angels in relief sit at either side of the arch, which is carried on two tall pillars and topped with a cross.",
+      "The entrance arch of the Infant Jesus Church stands at the gate in front of the shrine buildings. Kneeling angels in relief sit at either side of the arch, which is carried on two tall pillars and topped with a cross.",
       "The shrine's name and inscriptions in English and Tamil are set into the arch and the pillars."
     ],
     "work": [
@@ -377,14 +382,14 @@
     ],
     "photos": [
       {
-        "source": "Infant Jesus Church/infant1.jpg",
+        "source": "Infant Jesus Church, Viveknagar/Infant Jesus Church, Viveknagar 01.jpg",
         "crop": {
           "bottom": 0.8
         },
-        "alt": "Entrance arch of the Infant Jesus Shrine with kneeling angels"
+        "alt": "Entrance arch of the Infant Jesus Church with kneeling angels"
       },
       {
-        "source": "Infant Jesus Church/infant3.jpg",
+        "source": "Infant Jesus Church, Viveknagar/Infant Jesus Church, Viveknagar 03.jpg",
         "crop": {
           "bottom": 0.88
         },
@@ -395,7 +400,7 @@
   {
     "id": "harrow-international-school",
     "name": "Harrow International School",
-    "location": "Bengaluru",
+    "location": "Devanahalli, Bengaluru",
     "sector": "public",
     "brandSite": "grcbangalore",
     "year": "[ASK CLIENT]",
@@ -424,19 +429,20 @@
     ],
     "photos": [
       {
-        "source": "Horow International School/harrow1.jpg",
+        "source": "Harrow International School, Devanahalli/Harrow International School, Devanahalli 01.jpg",
         "alt": "White balustrades on the terraces in front of the red-brick school building"
       },
       {
-        "source": "Horow International School/harrow2.jpg",
+        "source": "Harrow International School, Devanahalli/Harrow International School, Devanahalli 02.jpg",
         "alt": "Balustrades stepping down beside the main stairs"
       }
     ]
   },
   {
     "id": "veterinary-college-athani",
-    "name": "Veterinary College",
+    "name": "Government Veterinary College",
     "location": "Athani",
+    "client": "RK Infra",
     "sector": "public",
     "brandSite": "grcbangalore",
     "year": "[ASK CLIENT]",
@@ -461,11 +467,11 @@
     ],
     "photos": [
       {
-        "source": "Veterinary College – Athani/veterinarycollage.jpg",
+        "source": "Government Veterinary College, Athani - RK Infra/Government Veterinary College, Athani 03.jpg",
         "alt": "Main building of the Veterinary College, Athani, with its central and corner domes"
       },
       {
-        "source": "Veterinary College – Athani/vc2.png",
+        "source": "Government Veterinary College, Athani - RK Infra/Government Veterinary College, Athani 01.png",
         "alt": "Entrance porch and wing of the college with white cornices and window hoods"
       }
     ]
@@ -506,16 +512,20 @@
     ],
     "photos": [
       {
-        "source": "Venkatamma Ramaiah Kalyana Soudha/vrks1.jpg",
+        "source": "Venkatamma Ramaiah Kalyana Soudha/Venkatamma Ramaiah Kalyana Soudha 02.jpg",
         "alt": "Front of Venkatamma Ramaiah Kalyana Soudha at dusk"
       },
       {
-        "source": "Venkatamma Ramaiah Kalyana Soudha/vrks2.jpg",
+        "source": "Venkatamma Ramaiah Kalyana Soudha/Venkatamma Ramaiah Kalyana Soudha 03.jpg",
         "alt": "Inside the hall, with mouldings around the windows under a coloured-glass roof"
       },
       {
-        "source": "Venkatamma Ramaiah Kalyana Soudha/vrks3.jpg",
+        "source": "Venkatamma Ramaiah Kalyana Soudha/Venkatamma Ramaiah Kalyana Soudha 04.jpg",
         "alt": "Pilasters and window surrounds along the hall wall"
+      },
+      {
+        "source": "Venkatamma Ramaiah Kalyana Soudha/Venkatamma Ramaiah Kalyana Soudha 01.jpg",
+        "alt": "Pilaster in the hall with a moulded capital, fluted strips and a lattice relief panel"
       }
     ]
   },
@@ -551,23 +561,23 @@
     ],
     "photos": [
       {
-        "source": "Princess Golf/princess2.jpg",
+        "source": "Princess Golf/Princess Golf 01.jpg",
         "alt": "Arched window with a carved surround between pilasters, inside the hall"
       },
       {
-        "source": "Princess Golf/princess4.jpg",
+        "source": "Princess Golf/Princess Golf 03.jpg",
         "alt": "The hall, with arched windows and pilasters along the wall"
       },
       {
-        "source": "Princess Golf/princess5.jpg",
+        "source": "Princess Golf/Princess Golf 04.jpg",
         "alt": "Paired columns with ornate capitals at the corner of the building"
       },
       {
-        "source": "Princess Golf/princess6.jpg",
+        "source": "Princess Golf/Princess Golf 05.jpg",
         "alt": "Bases of the paired square columns"
       },
       {
-        "source": "Princess Golf/princess3.jpg",
+        "source": "Princess Golf/Princess Golf 02.jpg",
         "alt": "Colonnade along the verandah"
       }
     ]
@@ -575,7 +585,8 @@
   {
     "id": "tdp-office",
     "name": "TDP Office",
-    "location": "[ASK CLIENT]",
+    "location": "Kalyandurga, Andhra Pradesh",
+    "client": "MLA",
     "sector": "offices",
     "brandSite": "grcbangalore",
     "year": "[ASK CLIENT]",
@@ -600,19 +611,19 @@
     ],
     "photos": [
       {
-        "source": "TDP Office/tdpoffice1.jpg",
+        "source": "TDP Office, Kalyandurga - MLA/TDP Office, Kalyandurga 01.jpg",
         "alt": "Front of the TDP Office with columns, pediment and pergola"
       },
       {
-        "source": "TDP Office/tdpoffice2.jpg",
+        "source": "TDP Office, Kalyandurga - MLA/TDP Office, Kalyandurga 02.jpg",
         "alt": "Verandah colonnade and cornice along the side of the building"
       },
       {
-        "source": "TDP Office/tdpoffice4.jpg",
+        "source": "TDP Office, Kalyandurga - MLA/TDP Office, Kalyandurga 04.jpg",
         "alt": "Corner of the building with the pediment and cornice"
       },
       {
-        "source": "TDP Office/tdpoffice3.jpg",
+        "source": "TDP Office, Kalyandurga - MLA/TDP Office, Kalyandurga 03.jpg",
         "alt": "The office and its pergola in the garden"
       }
     ]
@@ -621,6 +632,7 @@
     "id": "shriram-greenfield-bidarahalli",
     "name": "Shriram Greenfield",
     "location": "Bidarahalli, Bengaluru",
+    "client": "Shriram Properties",
     "sector": "residential",
     "brandSite": "grcbangalore",
     "year": "[ASK CLIENT]",
@@ -641,15 +653,15 @@
     ],
     "photos": [
       {
-        "source": "Shriram Greenfield – Bidarahalli/sriram2.jpg",
+        "source": "Shriram Greenfield, Bidarahalli - Shriram Properties/Shriram Greenfield, Bidarahalli 02.jpg",
         "alt": "Shriram Greenfield tower with leaf-pattern panels up its corners"
       },
       {
-        "source": "Shriram Greenfield – Bidarahalli/sriram1.jpg",
+        "source": "Shriram Greenfield, Bidarahalli - Shriram Properties/Shriram Greenfield, Bidarahalli 01.jpg",
         "alt": "Tower seen from below, with decorative panels along each edge"
       },
       {
-        "source": "Shriram Greenfield – Bidarahalli/sriram3.jpg",
+        "source": "Shriram Greenfield, Bidarahalli - Shriram Properties/Shriram Greenfield, Bidarahalli 03.jpg",
         "alt": "Leaf-pattern panels on the tower against a blue sky"
       }
     ]
@@ -678,14 +690,14 @@
     ],
     "photos": [
       {
-        "source": "Commercial Complex – Malleswaram/complex1.jpg",
+        "source": "Commercial Complex, Malleswaram/Commercial Complex, Malleswaram 01.jpg",
         "crop": {
           "bottom": 0.87
         },
         "alt": "Two jali-clad bays on the front of the commercial complex"
       },
       {
-        "source": "Commercial Complex – Malleswaram/racecourse2.jpg",
+        "source": "Commercial Complex, Malleswaram/Commercial Complex, Malleswaram 03.jpg",
         "crop": {
           "bottom": 0.85
         },
@@ -697,6 +709,7 @@
     "id": "aayakar-bhavan-kochi",
     "name": "Aayakar Bhavan",
     "location": "Kochi",
+    "client": "KIM Arts",
     "sector": "public",
     "brandSite": "grckochi",
     "year": "[ASK CLIENT]",
@@ -721,26 +734,26 @@
     ],
     "photos": [
       {
-        "source": "Aiykar Bhavan – Kochi/income2.jpg",
+        "source": "Aayakar Bhavan (Income Tax Office), Kochi - KIM Arts/Aayakar Bhavan (Income Tax Office), Kochi 02.jpg",
         "alt": "Tall dark columns rising up the front of Aayakar Bhavan"
       },
       {
-        "source": "Aiykar Bhavan – Kochi/income1.jpg",
+        "source": "Aayakar Bhavan (Income Tax Office), Kochi - KIM Arts/Aayakar Bhavan (Income Tax Office), Kochi 01.jpg",
         "alt": "Aayakar Bhavan, Kochi, with columns up the facade"
       },
       {
-        "source": "Aiykar Bhavan – Kochi/income3.jpg",
+        "source": "Aayakar Bhavan (Income Tax Office), Kochi - KIM Arts/Aayakar Bhavan (Income Tax Office), Kochi 03.jpg",
         "alt": "Columns at the glazed entrance above a green wall"
       },
       {
-        "source": "Aiykar Bhavan – Kochi/income4.jpg",
+        "source": "Aayakar Bhavan (Income Tax Office), Kochi - KIM Arts/Aayakar Bhavan (Income Tax Office), Kochi 04.jpg",
         "alt": "A column rising past the windows to the brackets under the cornice"
       }
     ]
   },
   {
     "id": "arabian-gold-diamonds-kochi",
-    "name": "Arabian Gold & Diamonds",
+    "name": "Arabian Gold and Diamond",
     "location": "Kochi",
     "sector": "retail",
     "brandSite": "grckochi",
@@ -766,7 +779,7 @@
     ],
     "photos": [
       {
-        "source": "Arabian Gold & Diamond – Kochi/agd.jpg",
+        "source": "Arabian Gold and Diamond, Kochi/Arabian Gold and Diamond, Kochi 01.jpg",
         "crop": {
           "top": 0.06,
           "bottom": 0.909
@@ -777,7 +790,7 @@
   },
   {
     "id": "basil-wood-international-gunjur",
-    "name": "Basil Wood International (ISKCON)",
+    "name": "Basil Woods International",
     "location": "Gunjur, Bengaluru",
     "sector": "public",
     "brandSite": "grcbangalore",
@@ -803,11 +816,21 @@
     ],
     "photos": [
       {
-        "source": "Basil Wood International – Gunjur (ISKCON)/basil.jpg",
+        "source": "Basil Woods International, Gunjur/Basil Woods International, Gunjur 03.jpg",
         "crop": {
           "bottom": 0.76
         },
         "alt": "Building with vertical fins wrapping the upper floor and ochre cladding below"
+      },
+      {
+        "source": "Basil Woods International, Gunjur/Basil Woods International, Gunjur 01.jpg",
+        "crop": {
+          "top": 0,
+          "bottom": 0.76,
+          "left": 0,
+          "right": 1
+        },
+        "alt": "The two-tone vertical fins across the upper floor, seen close up"
       }
     ]
   },
@@ -839,7 +862,7 @@
     ],
     "photos": [
       {
-        "source": "Coimbatore ISKCON/iskcon-temple.jpg",
+        "source": "ISKCON, Coimbatore/ISKCON, Coimbatore 01.jpg",
         "alt": "White jali panel with a radiating floral pattern and a gilded peacock at its centre"
       }
     ]
@@ -848,6 +871,7 @@
     "id": "renaissance-race-course-road",
     "name": "Renaissance Hotel",
     "location": "Race Course Road, Bengaluru",
+    "client": "Viceroy Group",
     "sector": "hospitality",
     "brandSite": "grcbangalore",
     "year": "[ASK CLIENT]",
@@ -868,7 +892,7 @@
     ],
     "photos": [
       {
-        "source": "Renaissance – Race Course Road/racecourse3.jpg",
+        "source": "Renaissance, Race Course Road - Viceroy Group/Renaissance, Race Course Road 01.jpg",
         "alt": "Three framed screen panels with a circle pattern in the boundary wall"
       }
     ]
@@ -877,6 +901,7 @@
     "id": "manyavar-jayanagar",
     "name": "Manyavar",
     "location": "Jayanagar 4th Block, Bengaluru",
+    "client": "Manyavar Group",
     "sector": "retail",
     "brandSite": "grcbangalore",
     "year": "[ASK CLIENT]",
@@ -897,7 +922,7 @@
     ],
     "photos": [
       {
-        "source": "Manyavar – Jayanagar 4th Block/manyavar.jpg",
+        "source": "Manyavar, Jayanagar 4th Block - Manyavar Group/Manyavar, Jayanagar 4th Block 01.jpg",
         "alt": "Manyavar store with an orange fluted facade above the shopfront"
       }
     ]
@@ -906,6 +931,7 @@
     "id": "janatha-bazar-basavana-bagewadi",
     "name": "Janatha Bazar",
     "location": "Basavana Bagewadi",
+    "client": "RK Infra",
     "sector": "retail",
     "brandSite": "grcbangalore",
     "year": "[ASK CLIENT]",
@@ -930,11 +956,11 @@
     ],
     "photos": [
       {
-        "source": "Janatha Bazar – Basavanabagevadi/Janatha2.jpg",
+        "source": "Janatha Bazar, Basavana Bagewadi - RK Infra/Janatha Bazar, Basavana Bagewadi 01.jpg",
         "alt": "Entrance stairs with a balustrade between tall columns"
       },
       {
-        "source": "Janatha Bazar – Basavanabagevadi/JanathaB1.jpg",
+        "source": "Janatha Bazar, Basavana Bagewadi - RK Infra/Janatha Bazar, Basavana Bagewadi 02.jpg",
         "alt": "Colonnade along the front of the Janatha Bazar building"
       }
     ]
@@ -971,7 +997,7 @@
     ],
     "photos": [
       {
-        "source": "Dharmavaram Saree Manufacturer Office – Dharmavaram/dar1.jpg",
+        "source": "Saree Manufacturer Office, Dharmavaram/Saree Manufacturer Office, Dharmavaram 01.jpg",
         "crop": {
           "bottom": 0.925
         },
@@ -983,6 +1009,7 @@
     "id": "cmh-hospital-kolar",
     "name": "CMH Hospital",
     "location": "Kolar",
+    "client": "RK Infra",
     "sector": "healthcare",
     "brandSite": "grcbangalore",
     "year": "[ASK CLIENT]",
@@ -1003,7 +1030,7 @@
     ],
     "photos": [
       {
-        "source": "CMH Hospital – Kolar/cmh-hospital.jpg",
+        "source": "CMH Hospital, Kolar - RK Infra/CMH Hospital, Kolar 01.jpg",
         "alt": "CMH Hospital facade with rows of white brackets under the window hoods"
       }
     ]
@@ -1012,6 +1039,7 @@
     "id": "victoria-hospital-bengaluru",
     "name": "Victoria Hospital",
     "location": "Bengaluru",
+    "client": "RK Infra",
     "sector": "healthcare",
     "brandSite": "grcbangalore",
     "year": "[ASK CLIENT]",
@@ -1040,15 +1068,16 @@
     ],
     "photos": [
       {
-        "source": "Victoria Hospital – Bengaluru/victoriahospital.jpg",
+        "source": "Victoria Hospital, Bengaluru - RK Infra/Victoria Hospital, Bengaluru 01.jpg",
         "alt": "Hospital building with an arched window surround, pilasters and an entrance porch"
       }
     ]
   },
   {
     "id": "sandur-manganese-iron-ores",
-    "name": "Sandur Manganese & Iron Ores",
-    "location": "[ASK CLIENT]",
+    "name": "Sandur House",
+    "location": "Bengaluru",
+    "client": "Sandur Manganese and Iron Ores Pvt Ltd",
     "sector": "offices",
     "brandSite": "grcbangalore",
     "noindex": "Until the client sends photos: one fact and no photos. Remove this line to list the page again.",
@@ -1064,5 +1093,688 @@
     "work": [],
     "drawing": "column",
     "photos": []
+  },
+  {
+    "id": "brindavanam-anantapur",
+    "name": "Brindavanam",
+    "location": "Anantapur, Andhra Pradesh",
+    "client": "MLA",
+    "sector": "residential",
+    "brandSite": "gfrcinnovation",
+    "year": "[ASK CLIENT]",
+    "material": "[ASK CLIENT]",
+    "finish": "[ASK CLIENT]",
+    "size": "[ASK CLIENT]",
+    "scope": "[ASK CLIENT]",
+    "summary": "Corinthian columns, layered cornices and carved relief panels on a classical private house.",
+    "description": [
+      "Brindavanam is a private house at Anantapur, Andhra Pradesh, built in a full classical style. Two-storey porticos of round columns with Corinthian capitals stand at the front, and deep layered cornices circle the house at every floor.",
+      "Carved scroll relief panels fill the friezes, a framed relief crowns a full-height window, and scrolled brackets mark the corners."
+    ],
+    "work": [
+      {
+        "type": "column",
+        "note": "Round columns with Corinthian capitals on the porticos"
+      },
+      {
+        "type": "cornice",
+        "note": "Layered cornices and scrolled corner brackets"
+      },
+      {
+        "type": "ornament",
+        "note": "Carved scroll relief panels and a framed relief over a window"
+      }
+    ],
+    "photos": [
+      {
+        "source": "Brindavanam, Anantapur Client House, MLA/Brindavanam, Anantapur Client House, MLA 08.jpeg",
+        "alt": "Front of the house with a two-storey portico of round columns and Corinthian capitals"
+      },
+      {
+        "source": "Brindavanam, Anantapur Client House, MLA/Brindavanam, Anantapur Client House, MLA 01.jpeg",
+        "alt": "Corinthian capital on a round column under a deep layered cornice"
+      },
+      {
+        "source": "Brindavanam, Anantapur Client House, MLA/Brindavanam, Anantapur Client House, MLA 03.jpeg",
+        "alt": "Entrance portico of tall round columns beside a full-height window"
+      },
+      {
+        "source": "Brindavanam, Anantapur Client House, MLA/Brindavanam, Anantapur Client House, MLA 06.jpeg",
+        "alt": "Tall window framed by pilasters and a cornice with a carved relief at the centre"
+      },
+      {
+        "source": "Brindavanam, Anantapur Client House, MLA/Brindavanam, Anantapur Client House, MLA 04.jpeg",
+        "alt": "Carved scroll relief panel set in a moulded frieze under the cornice"
+      },
+      {
+        "source": "Brindavanam, Anantapur Client House, MLA/Brindavanam, Anantapur Client House, MLA 10.jpeg",
+        "alt": "Wide view of the house with porticos and layered cornices on two wings"
+      },
+      {
+        "source": "Brindavanam, Anantapur Client House, MLA/Brindavanam, Anantapur Client House, MLA 12.jpeg",
+        "alt": "Corner of the house with a scrolled bracket, columns and cornice"
+      },
+      {
+        "source": "Brindavanam, Anantapur Client House, MLA/Brindavanam, Anantapur Client House, MLA 02.jpeg",
+        "alt": "Three-storey side wing with cornices at each floor and moulded window bands"
+      },
+      {
+        "source": "Brindavanam, Anantapur Client House, MLA/Brindavanam, Anantapur Client House, MLA 09.jpeg",
+        "alt": "Portico seen from the side, with round columns and capitals under a deep cornice"
+      }
+    ]
+  },
+  {
+    "id": "living-walls-castle-street",
+    "name": "Living Walls",
+    "location": "Castle Street, Bengaluru",
+    "client": "Synergy Building Solutions",
+    "sector": "retail",
+    "brandSite": "grcbangalore",
+    "year": "[ASK CLIENT]",
+    "material": "[ASK CLIENT]",
+    "finish": "[ASK CLIENT]",
+    "size": "[ASK CLIENT]",
+    "scope": "[ASK CLIENT]",
+    "summary": "An orange sculpted facade with oval and arched openings, standing on broad arches at street level.",
+    "description": [
+      "Living Walls, a commercial building on Castle Street in Bengaluru, is dressed in a single orange facade that wraps both of its street sides. The surface is cut through with tall openings rounded at top and bottom, some paired as ovals and some rising as arches, over three floors.",
+      "At the base the facade spreads onto broad arches, leaving the ground floor open to the pavement. Several photos were taken while the last scaffolding was still in place."
+    ],
+    "work": [
+      {
+        "type": "panel",
+        "note": "A continuous sculpted facade over three floors and two street sides"
+      },
+      {
+        "type": "arch",
+        "note": "Broad arches at street level"
+      },
+      {
+        "type": "custom",
+        "note": "Oval and arched openings formed in the facade"
+      }
+    ],
+    "photos": [
+      {
+        "source": "Living Walls, Castle Street - Synergy Building Solutions/Living Walls, Castle Street 03.jpeg",
+        "alt": "Orange facade screen with rows of round-ended openings over wide arches at street level"
+      },
+      {
+        "source": "Living Walls, Castle Street - Synergy Building Solutions/Living Walls, Castle Street 02.jpeg",
+        "alt": "Looking up at the oval and arched openings of the orange screen"
+      },
+      {
+        "source": "Living Walls, Castle Street - Synergy Building Solutions/Living Walls, Castle Street 04.jpeg",
+        "alt": "Corner of the building with the screen wrapping round two sides"
+      },
+      {
+        "source": "Living Walls, Castle Street - Synergy Building Solutions/Living Walls, Castle Street 05.jpeg",
+        "alt": "Street view of the orange screen across three floors"
+      },
+      {
+        "source": "Living Walls, Castle Street - Synergy Building Solutions/Living Walls, Castle Street 01.jpeg",
+        "alt": "The building from the street, with the screen above a dark ground floor"
+      },
+      {
+        "source": "Living Walls, Castle Street - Synergy Building Solutions/Living Walls, Castle Street 06.jpeg",
+        "alt": "Side of the screen during installation, with scaffolding"
+      }
+    ]
+  },
+  {
+    "id": "isro-cv-raman-nagar",
+    "name": "ISRO",
+    "location": "CV Raman Nagar, Bengaluru",
+    "client": "SKS Karkala Projects Pvt Ltd",
+    "sector": "public",
+    "brandSite": "grcbangalore",
+    "year": "[ASK CLIENT]",
+    "material": "[ASK CLIENT]",
+    "finish": "[ASK CLIENT]",
+    "size": "[ASK CLIENT]",
+    "scope": "[ASK CLIENT]",
+    "summary": "Grooved cream cladding, keystone arches and bracketed balconies on a five-storey ISRO building.",
+    "description": [
+      "A five-storey ISRO building in CV Raman Nagar, Bengaluru, clad in cream panels with horizontal grooves that give the walls a coursed-stone look.",
+      "The ground floor has a row of arched openings with moulded surrounds and keystones; balconies project on deep brackets, and each window has a moulded sill. The photos show the cladding being fixed, with scaffolding still up."
+    ],
+    "work": [
+      {
+        "type": "panel",
+        "note": "Cream cladding panels with horizontal grooves"
+      },
+      {
+        "type": "arch",
+        "note": "Arched openings with moulded surrounds and keystones"
+      },
+      {
+        "type": "cornice",
+        "note": "Balcony brackets and moulded window sills"
+      }
+    ],
+    "photos": [
+      {
+        "source": "SKS Karkala - SKS Karkala Projects Pvt Ltd/SKS Karkala 03.jpeg",
+        "alt": "Cream grooved facade panels above arched ground-floor openings"
+      },
+      {
+        "source": "SKS Karkala - SKS Karkala Projects Pvt Ltd/SKS Karkala 05.jpeg",
+        "alt": "Corner of the building where the cladding panels meet, above arched openings"
+      },
+      {
+        "source": "SKS Karkala - SKS Karkala Projects Pvt Ltd/SKS Karkala 04.jpeg",
+        "alt": "Long facade with grooved panels, a balcony on brackets and arched openings below"
+      },
+      {
+        "source": "SKS Karkala - SKS Karkala Projects Pvt Ltd/SKS Karkala 02.jpeg",
+        "alt": "The facade in evening light, with arched openings along the ground floor"
+      },
+      {
+        "source": "SKS Karkala - SKS Karkala Projects Pvt Ltd/SKS Karkala 01.jpeg",
+        "alt": "Five floors of grooved cladding panels behind scaffolding"
+      },
+      {
+        "source": "SKS Karkala - SKS Karkala Projects Pvt Ltd/SKS Karkala 06.jpeg",
+        "alt": "End of the building with balconies on brackets"
+      }
+    ]
+  },
+  {
+    "id": "pg-centre-ramanagar",
+    "name": "PG Centre",
+    "location": "Ramanagara",
+    "client": "SKS Karkala Projects Pvt Ltd",
+    "sector": "public",
+    "brandSite": "grcbangalore",
+    "year": "[ASK CLIENT]",
+    "material": "[ASK CLIENT]",
+    "finish": "[ASK CLIENT]",
+    "size": "[ASK CLIENT]",
+    "scope": "[ASK CLIENT]",
+    "summary": "Roof domes, a round-column portico and balustrades on a five-storey college in Ramanagara.",
+    "description": [
+      "A postgraduate college building in Ramanagara, five storeys high in peach and terracotta red, with domes over the centre and the corners of the roof.",
+      "A portico of tall round white columns stands at the entrance, with a balustrade on top. More balustrades line the parapets, and every floor is trimmed with cornices and moulded window surrounds."
+    ],
+    "work": [
+      {
+        "type": "dome",
+        "note": "Domes over the centre and corners of the roof"
+      },
+      {
+        "type": "column",
+        "note": "Tall round columns at the entrance portico"
+      },
+      {
+        "type": "balustrade",
+        "note": "Balustrades on the portico and along the parapets"
+      },
+      {
+        "type": "cornice",
+        "note": "Cornices and window surrounds on each floor"
+      }
+    ],
+    "photos": [
+      {
+        "source": "PG Centre, Ramanagar - SKS Karkala Projects Pvt Ltd/PG Centre, Ramanagar 03.jpeg",
+        "alt": "Entrance porch of round white columns with a balustrade above, beside a five-storey wing"
+      },
+      {
+        "source": "PG Centre, Ramanagar - SKS Karkala Projects Pvt Ltd/PG Centre, Ramanagar 01.jpeg",
+        "alt": "The college building with domes on the roof and a columned porch at the centre"
+      },
+      {
+        "source": "PG Centre, Ramanagar - SKS Karkala Projects Pvt Ltd/PG Centre, Ramanagar 02.jpeg",
+        "alt": "Front of the building with three roof domes and balustraded parapets"
+      }
+    ]
+  },
+  {
+    "id": "sjr-vivo-city-nelamangala",
+    "name": "SJR Vivo City",
+    "location": "Nelamangala",
+    "client": "Prime Co Realty Private Limited",
+    "sector": "residential",
+    "brandSite": "grcbangalore",
+    "year": "[ASK CLIENT]",
+    "material": "[ASK CLIENT]",
+    "finish": "[ASK CLIENT]",
+    "size": "[ASK CLIENT]",
+    "scope": "[ASK CLIENT]",
+    "summary": "A sweeping colonnade of white arches round a fountain court, and tall arched windows on a two-storey building.",
+    "description": [
+      "At SJR Vivo City, a residential development at Nelamangala, a colonnade of white arches sweeps in a curve around the fountain court at the entrance. Each arch carries a fanlight and stands between pilasters.",
+      "Next to the court, a two-storey white building has a long run of tall arched windows set between pilasters, below a plain cornice. The photos were taken before the scaffolding was cleared."
+    ],
+    "work": [
+      {
+        "type": "arch",
+        "note": "A curved colonnade of arches and tall arched windows"
+      },
+      {
+        "type": "column",
+        "note": "Pilasters between the arches"
+      },
+      {
+        "type": "cornice",
+        "note": "A plain cornice along the roof"
+      }
+    ],
+    "photos": [
+      {
+        "source": "SJR Vivo City, Nelamangala - Prime Co Realty Private Limited/SJR Vivo City, Nelamangala 01.jpeg",
+        "alt": "Curved colonnade of white arches around a fountain court"
+      },
+      {
+        "source": "SJR Vivo City, Nelamangala - Prime Co Realty Private Limited/SJR Vivo City, Nelamangala 02.jpeg",
+        "alt": "Arched colonnade with pilasters, seen across the forecourt"
+      },
+      {
+        "source": "Nelamangala - Prime Co Realty Private Limited/Nelamangala 02.jpeg",
+        "alt": "Two-storey white building with a row of tall arched windows"
+      },
+      {
+        "source": "Nelamangala - Prime Co Realty Private Limited/Nelamangala 03.jpeg",
+        "alt": "Arched windows with fanlights between pilasters, under a plain cornice"
+      },
+      {
+        "source": "SJR Vivo City, Nelamangala - Prime Co Realty Private Limited/SJR Vivo City, Nelamangala 04.jpeg",
+        "alt": "Side of the arched building among trees"
+      },
+      {
+        "source": "Nelamangala - Prime Co Realty Private Limited/Nelamangala 04.jpeg",
+        "alt": "Corner of the building with arched windows on two sides"
+      }
+    ]
+  },
+  {
+    "id": "courtyard-by-marriott-hebbal",
+    "name": "Courtyard by Marriott, Hebbal",
+    "location": "Hebbal, Bengaluru",
+    "client": "MRG Group",
+    "sector": "hospitality",
+    "brandSite": "grcbangalore",
+    "year": "[ASK CLIENT]",
+    "material": "[ASK CLIENT]",
+    "finish": "[ASK CLIENT]",
+    "size": "[ASK CLIENT]",
+    "scope": "[ASK CLIENT]",
+    "summary": "Tall arches along the ground floor and decorated vertical bands on a hotel at Hebbal.",
+    "description": [
+      "The Courtyard by Marriott at Hebbal, Bengaluru, built for the same client as the earlier Courtyard by Marriott in the city. Tall arched openings line the ground floor along the road.",
+      "Above, decorated vertical bands and panels divide the upper floors into bays, and a moulded parapet runs along the top."
+    ],
+    "work": [
+      {
+        "type": "arch",
+        "note": "Tall arched openings on the ground floor"
+      },
+      {
+        "type": "ornament",
+        "note": "Decorated vertical bands and panels"
+      },
+      {
+        "type": "cornice",
+        "note": "A moulded parapet along the roof"
+      }
+    ],
+    "photos": [
+      {
+        "source": "Courtyard by Marriott, Hebbal - MRG Group/Courtyard by Marriott, Hebbal 01.jpeg",
+        "alt": "Hotel facade with tall arches at ground level and ornamented vertical bands above"
+      },
+      {
+        "source": "Courtyard by Marriott, Hebbal - MRG Group/Courtyard by Marriott, Hebbal 03.jpeg",
+        "alt": "The hotel from the road, with its arched ground floor"
+      },
+      {
+        "source": "Courtyard by Marriott, Hebbal - MRG Group/Courtyard by Marriott, Hebbal 02.jpeg",
+        "alt": "Long side of the hotel under the Courtyard by Marriott sign"
+      }
+    ]
+  },
+  {
+    "id": "helens-hotel-marathahalli",
+    "name": "Helen's Hotel",
+    "location": "Marathahalli-Sarjapur Road, Bengaluru",
+    "sector": "hospitality",
+    "brandSite": "grcbangalore",
+    "year": "[ASK CLIENT]",
+    "material": "[ASK CLIENT]",
+    "finish": "[ASK CLIENT]",
+    "size": "[ASK CLIENT]",
+    "scope": "[ASK CLIENT]",
+    "summary": "Horseshoe arches on round columns around a restaurant courtyard, under a balustrade.",
+    "description": [
+      "Helen's Hotel is a restaurant on the Marathahalli-Sarjapur Road in Bengaluru, laid out around an open courtyard.",
+      "Horseshoe arches on round columns run round the courtyard, their surrounds and the column shafts inlaid with patterned tile. A balustrade edges the upper floor."
+    ],
+    "work": [
+      {
+        "type": "arch",
+        "note": "Horseshoe arches round the courtyard"
+      },
+      {
+        "type": "column",
+        "note": "Round columns carrying the arches"
+      },
+      {
+        "type": "balustrade",
+        "note": "A balustrade along the upper floor"
+      }
+    ],
+    "photos": [
+      {
+        "source": "Helen's Hotel, Marathahalli-Sarjapur Road/Helen's Hotel, Marathahalli-Sarjapur Road 01.jpeg",
+        "alt": "Courtyard with horseshoe arches on round columns and a balustrade above"
+      },
+      {
+        "source": "Helen's Hotel, Marathahalli-Sarjapur Road/Helen's Hotel, Marathahalli-Sarjapur Road 03.jpeg",
+        "alt": "Row of horseshoe arches under the balustraded upper floor"
+      }
+    ]
+  },
+  {
+    "id": "karnataka-hockey-stadium",
+    "name": "Karnataka Hockey Stadium",
+    "location": "Shanthinagar, Bengaluru",
+    "sector": "public",
+    "brandSite": "grcbangalore",
+    "year": "[ASK CLIENT]",
+    "material": "[ASK CLIENT]",
+    "finish": "[ASK CLIENT]",
+    "size": "[ASK CLIENT]",
+    "scope": "[ASK CLIENT]",
+    "summary": "A large square-grid jali screen on the stadium building, and a floral jali design.",
+    "description": [
+      "At the hockey stadium in Shanthinagar, Bengaluru, the front of the building carries a large square-grid jali screen over the covered parking, with jali on the side bays too.",
+      "A floral jali with a four-petal pattern, set in a plain frame, is also shown on site before it was fixed."
+    ],
+    "work": [
+      {
+        "type": "jali",
+        "note": "A square-grid jali screen on the front, and floral jali panels"
+      }
+    ],
+    "photos": [
+      {
+        "source": "Karnataka Hockey Stadium, Shanthinagar/Karnataka Hockey Stadium, Shanthinagar 03.jpeg",
+        "alt": "Large square-grid jali screen across the front of the hockey stadium building"
+      },
+      {
+        "source": "Karnataka Hockey Stadium, Shanthinagar/Karnataka Hockey Stadium, Shanthinagar 01.jpeg",
+        "alt": "Floral jali panel with a four-petal pattern, before fixing"
+      }
+    ]
+  },
+  {
+    "id": "family-court-shanthinagar",
+    "name": "Family Court",
+    "location": "Shanthinagar, Bengaluru",
+    "client": "Balaji Krupa Construction Pvt Ltd",
+    "sector": "public",
+    "brandSite": "grcbangalore",
+    "year": "[ASK CLIENT]",
+    "material": "[ASK CLIENT]",
+    "finish": "[ASK CLIENT]",
+    "size": "[ASK CLIENT]",
+    "scope": "[ASK CLIENT]",
+    "summary": "Stepped white cornices at three levels on a seven-storey red court building.",
+    "description": [
+      "The Family Court building in Shanthinagar, Bengaluru, rises seven storeys in red. White moulded cornices run round it at three levels, stepping in and out with the facade and dividing its height."
+    ],
+    "work": [
+      {
+        "type": "cornice",
+        "note": "White cornices at three levels, stepping with the facade"
+      }
+    ],
+    "photos": [
+      {
+        "source": "Family Court, Shanthinagar - Balaji Krupa Construction Pvt Ltd/Family Court, Shanthinagar 02.jpeg",
+        "alt": "Red court building with white moulded cornice bands at three levels"
+      },
+      {
+        "source": "Family Court, Shanthinagar - Balaji Krupa Construction Pvt Ltd/Family Court, Shanthinagar 01.jpeg",
+        "alt": "Stepped white cornices running along the red facade"
+      }
+    ]
+  },
+  {
+    "id": "brigade-devanahalli",
+    "name": "Brigade",
+    "location": "Devanahalli, Bengaluru",
+    "sector": "residential",
+    "brandSite": "grcbangalore",
+    "year": "[ASK CLIENT]",
+    "material": "[ASK CLIENT]",
+    "finish": "[ASK CLIENT]",
+    "size": "[ASK CLIENT]",
+    "scope": "[ASK CLIENT]",
+    "summary": "Six tall arched lattice screens along a wall at the foot of apartment towers.",
+    "description": [
+      "At a Brigade apartment project in Devanahalli, six tall arched frames, each filled with a diamond lattice, line a long wall between the towers."
+    ],
+    "work": [
+      {
+        "type": "jali",
+        "note": "Diamond lattice screens"
+      },
+      {
+        "type": "arch",
+        "note": "Tall arched frames around the screens"
+      }
+    ],
+    "photos": [
+      {
+        "source": "Brigade, Devanahalli/Brigade, Devanahalli 01.jpeg",
+        "alt": "Six tall arched lattice screens across a wall between apartment towers"
+      }
+    ]
+  },
+  {
+    "id": "apartment-richmond-town",
+    "name": "Apartment, Richmond Town",
+    "location": "Richmond Town, Bengaluru",
+    "sector": "residential",
+    "brandSite": "grcbangalore",
+    "year": "[ASK CLIENT]",
+    "material": "[ASK CLIENT]",
+    "finish": "[ASK CLIENT]",
+    "size": "[ASK CLIENT]",
+    "scope": "[ASK CLIENT]",
+    "summary": "White screens pierced with round holes beside the balconies of a four-storey apartment.",
+    "description": [
+      "A four-storey apartment building in Richmond Town, Bengaluru. Beside the balconies on each floor stand tall white screens perforated with round holes of different sizes, for shade and privacy."
+    ],
+    "work": [
+      {
+        "type": "jali",
+        "note": "Tall perforated screens beside the balconies"
+      }
+    ],
+    "photos": [
+      {
+        "source": "Apartment, Richmond Town/Apartment, Richmond Town 01.jpeg",
+        "alt": "Apartment front with tall white screens pierced with round holes beside the balconies"
+      }
+    ]
+  },
+  {
+    "id": "commercial-building-banashankari",
+    "name": "Commercial Building, Banashankari",
+    "location": "Banashankari, Bengaluru",
+    "sector": "retail",
+    "brandSite": "grcbangalore",
+    "year": "[ASK CLIENT]",
+    "material": "[ASK CLIENT]",
+    "finish": "[ASK CLIENT]",
+    "size": "[ASK CLIENT]",
+    "scope": "[ASK CLIENT]",
+    "summary": "Square jali panels and plain panels in a steel frame on a five-storey front.",
+    "description": [
+      "A five-storey commercial building in Banashankari, Bengaluru. Its front alternates open jali panels in a square pattern with plain grey panels, all set in a steel frame in front of the floors."
+    ],
+    "work": [
+      {
+        "type": "jali",
+        "note": "Jali panels in a square pattern"
+      },
+      {
+        "type": "panel",
+        "note": "Plain facade panels"
+      }
+    ],
+    "photos": [
+      {
+        "source": "Commercial Building, Banashankari/Commercial Building, Banashankari 02.jpeg",
+        "crop": {
+          "top": 0,
+          "bottom": 0.86,
+          "left": 0,
+          "right": 1
+        },
+        "alt": "Front of grid-pattern jali panels and plain panels on five floors"
+      },
+      {
+        "source": "Commercial Building, Banashankari/Commercial Building, Banashankari 01.jpeg",
+        "crop": {
+          "top": 0,
+          "bottom": 0.86,
+          "left": 0,
+          "right": 1
+        },
+        "alt": "Looking up the facade at rows of jali panels in a steel frame"
+      },
+      {
+        "source": "Commercial Building, Banashankari/Commercial Building, Banashankari 03.jpeg",
+        "crop": {
+          "top": 0,
+          "bottom": 0.86,
+          "left": 0,
+          "right": 1
+        },
+        "alt": "Side view of the jali and plain panels"
+      }
+    ]
+  },
+  {
+    "id": "urban-field-reality-hoskote",
+    "name": "Urban Field Reality",
+    "location": "Hoskote",
+    "client": "Urban Field Reality",
+    "sector": "residential",
+    "brandSite": "grcbangalore",
+    "year": "[ASK CLIENT]",
+    "material": "[ASK CLIENT]",
+    "finish": "[ASK CLIENT]",
+    "size": "[ASK CLIENT]",
+    "scope": "[ASK CLIENT]",
+    "summary": "A raised canopy of jali panels with triangular openings, on pillars.",
+    "description": [
+      "A canopy for Urban Field Reality at Hoskote: square jali panels with a triangular pattern, laid flat and raised on pillars above the building, so the light falls through it in a pattern."
+    ],
+    "work": [
+      {
+        "type": "jali",
+        "note": "Square jali panels with triangular openings"
+      },
+      {
+        "type": "custom",
+        "note": "A flat canopy raised on pillars"
+      }
+    ],
+    "photos": [
+      {
+        "source": "Urban Field Reality, Hoskote - Urban Field Reality/Urban Field Reality, Hoskote 01.jpeg",
+        "alt": "Canopy of square jali panels with triangular openings, held on pillars"
+      },
+      {
+        "source": "Urban Field Reality, Hoskote - Urban Field Reality/Urban Field Reality, Hoskote 02.jpeg",
+        "alt": "Looking up at the jali canopy against the sky"
+      },
+      {
+        "source": "Urban Field Reality, Hoskote - Urban Field Reality/Urban Field Reality, Hoskote 03.jpeg",
+        "alt": "Underside of the canopy and its supporting pillar"
+      }
+    ]
+  },
+  {
+    "id": "assets-whitefield",
+    "name": "Assets",
+    "location": "Whitefield, Bengaluru",
+    "sector": "residential",
+    "brandSite": "grcbangalore",
+    "year": "[ASK CLIENT]",
+    "material": "[ASK CLIENT]",
+    "finish": "[ASK CLIENT]",
+    "size": "[ASK CLIENT]",
+    "scope": "[ASK CLIENT]",
+    "summary": "A garden pavilion on four fluted square pillars, under a deep cornice.",
+    "description": [
+      "A pavilion in the grounds of an apartment development in Whitefield, Bengaluru. Four fluted square pillars with moulded bases and capitals hold up a roof edged with a deep cornice. The paving had not yet been laid when the photos were taken."
+    ],
+    "work": [
+      {
+        "type": "column",
+        "note": "Fluted square pillars with bases and capitals"
+      },
+      {
+        "type": "cornice",
+        "note": "A deep cornice round the roof"
+      }
+    ],
+    "photos": [
+      {
+        "source": "Assets, Whitefield/Assets, Whitefield 02.jpeg",
+        "crop": {
+          "top": 0,
+          "bottom": 0.9,
+          "left": 0,
+          "right": 1
+        },
+        "alt": "Garden pavilion with fluted square pillars under a deep cornice"
+      },
+      {
+        "source": "Assets, Whitefield/Assets, Whitefield 01.jpeg",
+        "crop": {
+          "top": 0,
+          "bottom": 0.84,
+          "left": 0,
+          "right": 1
+        },
+        "alt": "Fluted pillars with moulded capitals carrying the pavilion roof"
+      }
+    ]
+  },
+  {
+    "id": "janatha-bazar-hubli",
+    "name": "Janatha Bazar, Hubballi",
+    "location": "Hubballi",
+    "client": "Mahanandi Constructions",
+    "sector": "retail",
+    "brandSite": "grcbangalore",
+    "year": "[ASK CLIENT]",
+    "material": "[ASK CLIENT]",
+    "finish": "[ASK CLIENT]",
+    "size": "[ASK CLIENT]",
+    "scope": "[ASK CLIENT]",
+    "summary": "A pink perforated screen, folded in a zigzag, running the full height of a store front.",
+    "description": [
+      "A Janatha Bazar store in Hubballi. A single pink perforated screen, folded in a shallow zigzag, runs from the ground to the roof at the centre of the three-storey front."
+    ],
+    "work": [
+      {
+        "type": "panel",
+        "note": "A full-height folded, perforated screen"
+      }
+    ],
+    "photos": [
+      {
+        "source": "Janatha Bazar, Hubli - Mahanandi Constructions/Janatha Bazar, Hubli 01.jpeg",
+        "alt": "Full-height pink perforated screen folded down the centre of the facade"
+      }
+    ]
   }
 ]
