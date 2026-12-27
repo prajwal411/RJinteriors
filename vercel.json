@@ -24,7 +24,21 @@
     { "source": "/updates.php/41844/(.*)", "destination": "/products/#grc-custom", "statusCode": 301 },
     { "source": "/updates.php/42096/(.*)", "destination": "/products/#frp-planters", "statusCode": 301 },
     { "source": "/updates.php/42514/(.*)", "destination": "/products/#facade-panels", "statusCode": 301 },
-    { "source": "/updates.php/47418/(.*)", "destination": "/products/#frp", "statusCode": 301 }
+    { "source": "/updates.php/47418/(.*)", "destination": "/products/#frp", "statusCode": 301 },
+    { "source": "/our-projects/", "destination": "/projects/", "statusCode": 301 },
+    { "source": "/site-list/", "destination": "/projects/", "statusCode": 301 },
+    { "source": "/about-us/", "destination": "/about/", "statusCode": 301 },
+    { "source": "/shop/", "destination": "/products/", "statusCode": 301 },
+    { "source": "/services/frp/", "destination": "/products/#frp", "statusCode": 301 },
+    { "source": "/grc-mural/", "destination": "/products/#grc-custom", "statusCode": 301 },
+    { "source": "/grc-fountains/", "destination": "/products/#grc-custom", "statusCode": 301 },
+    { "source": "/grc-landscape/", "destination": "/products/#grc-custom", "statusCode": 301 },
+    { "source": "/grc-fins/", "destination": "/products/#fins", "statusCode": 301 },
+    { "source": "/grc-pillar/", "destination": "/products/#columns", "statusCode": 301 },
+    { "source": "/grc-jali/", "destination": "/products/#jalis", "statusCode": 301 },
+    { "source": "/grc-screen/", "destination": "/products/#jalis", "statusCode": 301 },
+    { "source": "/in/:city/grc-jali/", "destination": "/products/#jalis", "statusCode": 301 },
+    { "source": "/in/:city/grc-domes/", "destination": "/products/#domes-minarets", "statusCode": 301 }
   ],
   "headers": [
     {

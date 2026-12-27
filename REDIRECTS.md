@@ -50,3 +50,24 @@ RJIC doesn't currently list these products or topics, so a redirect would send t
 - On Vercel, `cleanUrls` runs before these rules and turns `/services.html` into `/services/` first. So each `.html` row also has a rule for its `/name/` form. The `.html` rule is kept for the local preview. Both kinds of old address take two hops, which Google follows fine.
 - `updates.php` addresses get a trailing `/` from Vercel first, then the rule matches: also two hops.
 - `/about.html` and `/contact.html` already redirect in one hop through Vercel's `cleanUrls`.
+
+## Dead links found in Bing, 27 Dec 2026 (14)
+
+Only pages with a real match. Old city pages for interior design, construction and maintenance still return 404.
+
+| Old URL | New page |
+|---|---|
+| `/our-projects/` | `/projects/` |
+| `/site-list/` | `/projects/` |
+| `/about-us/` | `/about/` |
+| `/shop/` | `/products/` |
+| `/services/frp/` | `/products/#frp` |
+| `/grc-mural/` | `/products/#grc-custom` |
+| `/grc-fountains/` | `/products/#grc-custom` |
+| `/grc-landscape/` | `/products/#grc-custom` |
+| `/grc-fins/` | `/products/#fins` |
+| `/grc-pillar/` | `/products/#columns` |
+| `/grc-jali/` | `/products/#jalis` |
+| `/grc-screen/` | `/products/#jalis` |
+| `/in/:city/grc-jali/` | `/products/#jalis` |
+| `/in/:city/grc-domes/` | `/products/#domes-minarets` |
