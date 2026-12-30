@@ -420,7 +420,8 @@ async function build() {
     // Name what was made, for searches like "jali screens hotel Bengaluru". Google cuts titles at
     // about 60 characters, so use the longest of these that fits.
     const shorts = [...new Set(p.work.map((item) => types.work[item.type].short))];
-    const title = [
+    // "seoTitle" in projects.json wins, for projects people search for by name.
+    const title = p.seoTitle || [
       shorts.length > 1 && `${p.name}${place}: ${shorts[0]} and ${shorts[1]} | RJIC`,
       shorts.length && `${p.name}${place}: ${shorts[0]} | RJIC`,
       `${p.name}${place} | Projects | RJIC`,
@@ -439,7 +440,7 @@ async function build() {
       bodyClass: 'page-project',
       title,
       // The first wording that lands in 140-160 characters, or the closest one
-      description: fitDescription([
+      description: p.seoDescription || fitDescription([
         `${p.summary} ${p.name}${place}: a project by RJ Interiors & Constructions (RJIC), Bangalore.`,
         `${p.summary} ${p.name}${place}, by RJ Interiors & Constructions (RJIC), Bangalore.`,
         `${p.summary} ${p.name}${place}, by RJ Interiors & Constructions, Bangalore.`,
