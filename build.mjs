@@ -133,6 +133,10 @@ async function build() {
       if (p[key] === ASK_CLIENT) p[key] = '';
     }
     p.url = `/projects/${p.id}/`;
+    // Name and place as one phrase. Some names already end with the place ("Courtyard by Marriott, Hebbal"),
+    // so that part of the location isn't repeated.
+    const [firstPlace, ...widerPlaces] = p.location ? p.location.split(', ') : [];
+    p.nameInPlace = p.name.endsWith(`, ${firstPlace}`) ? [p.name, ...widerPlaces].join(', ') : [p.name, p.location].filter(Boolean).join(', ');
     p.sectorLabel = types.sectors[p.sector];
     if (!p.sectorLabel) throw new Error(`Unknown sector "${p.sector}" for project ${p.id}`);
     for (const item of p.work) {
@@ -415,17 +419,17 @@ async function build() {
 
   // One page per project, from src/templates/project.html
   for (const p of projects) {
-    const place = p.location ? `, ${p.location}` : '';
+    const named = p.nameInPlace;
     const firstWork = p.work[0] && types.work[p.work[0].type];
     // Name what was made, for searches like "jali screens hotel Bengaluru". Google cuts titles at
     // about 60 characters, so use the longest of these that fits.
     const shorts = [...new Set(p.work.map((item) => types.work[item.type].short))];
     // "seoTitle" in projects.json wins, for projects people search for by name.
     const title = p.seoTitle || [
-      shorts.length > 1 && `${p.name}${place}: ${shorts[0]} and ${shorts[1]} | RJIC`,
-      shorts.length && `${p.name}${place}: ${shorts[0]} | RJIC`,
-      `${p.name}${place} | Projects | RJIC`,
-      `${p.name}${place} | RJIC`,
+      shorts.length > 1 && `${named}: ${shorts[0]} and ${shorts[1]} | RJIC`,
+      shorts.length && `${named}: ${shorts[0]} | RJIC`,
+      `${named} | Projects | RJIC`,
+      `${named} | RJIC`,
       // The town alone, without the state
       `${p.name}${p.location ? `, ${p.location.split(',')[0]}` : ''} | RJIC`,
     ].find((t) => t && t.length <= 60) || `${p.name} | RJIC`;
@@ -441,13 +445,13 @@ async function build() {
       title,
       // The first wording that lands in 140-160 characters, or the closest one
       description: p.seoDescription || fitDescription([
-        `${p.summary} ${p.name}${place}: a project by RJ Interiors & Constructions (RJIC), Bangalore.`,
-        `${p.summary} ${p.name}${place}, by RJ Interiors & Constructions (RJIC), Bangalore.`,
-        `${p.summary} ${p.name}${place}, by RJ Interiors & Constructions, Bangalore.`,
-        `${p.summary} ${p.name}${place}, by RJIC, Bangalore.`,
-        `${p.summary} Made for ${p.name}${place} by RJ Interiors & Constructions (RJIC) in Bangalore.`,
-        `${p.summary} ${p.name}${place}: elements made by RJ Interiors & Constructions (RJIC) in Bangalore.`,
-        `${p.summary} ${p.name}${place}: architectural elements made by RJ Interiors & Constructions (RJIC) in Bangalore.`,
+        `${p.summary} ${named}: a project by RJ Interiors & Constructions (RJIC), Bangalore.`,
+        `${p.summary} ${named}, by RJ Interiors & Constructions (RJIC), Bangalore.`,
+        `${p.summary} ${named}, by RJ Interiors & Constructions, Bangalore.`,
+        `${p.summary} ${named}, by RJIC, Bangalore.`,
+        `${p.summary} Made for ${named} by RJ Interiors & Constructions (RJIC) in Bangalore.`,
+        `${p.summary} ${named}: elements made by RJ Interiors & Constructions (RJIC) in Bangalore.`,
+        `${p.summary} ${named}: architectural elements made by RJ Interiors & Constructions (RJIC) in Bangalore.`,
       ]),
       trail: [{ name: 'Projects', path: '/projects/' }, { name: p.name, path: p.url }],
       ctaDrawing: firstWork ? firstWork.drawing : 'dome',
@@ -589,7 +593,7 @@ function jsonLd(site, page, absolute, projects, faq, project) {
       '@type': 'CreativeWork',
       '@id': absolute(`${p.url}#project`),
       url: absolute(p.url),
-      name: p.location ? `${p.name}, ${p.location}` : p.name,
+      name: p.nameInPlace,
       description: p.summary,
       creator: { '@id': org['@id'] },
       ...(p.location ? { locationCreated: { '@type': 'Place', name: p.location } } : {}),

@@ -1,5 +1,13 @@
 [
   {
+    "q": "What does RJ Interiors & Constructions do?",
+    "a": "<p>RJ Interiors &amp; Constructions (RJIC) makes GRC and FRP products for buildings: jalis, domes, columns, cornices, railings, facade panels, FRP tanks and planters. Each piece is <a href=\"/products/\">made to order</a> in Bangalore and delivered to site. RJIC is also the parent company of <a href=\"/brands/\">five brands</a>: GRC Bangalore, FRP Bangalore, GRC Chennai, GRC Kochi and GFRC Innovation.</p>"
+  },
+  {
+    "q": "Is GRC the same as GFRC?",
+    "a": "<p>Yes. GRC stands for glass fibre reinforced concrete and GFRC for glass fiber reinforced concrete. Both mean cement and sand reinforced with alkali-resistant glass fibre. GRC is the usual name in India, and GFRC is common on American drawings and specifications. If your drawing says GFRC, send it as it is: we make <a href=\"/products/#facade-panels\">facade panels</a>, jalis, columns and other pieces in this material in Bangalore.</p>"
+  },
+  {
     "q": "Where are your products made?",
     "a": "<p>Everything RJ Interiors &amp; Constructions (RJIC) and its five brands supply is made in Bangalore. GRC is made at our unit at {{site.address.line}}. FRP is made at FRP Bangalore's own factory.</p><p>We are open {{site.hours}}. <a href=\"{{site.address.directionsUrl}}\">Get directions on Google Maps</a>.</p>"
   },
